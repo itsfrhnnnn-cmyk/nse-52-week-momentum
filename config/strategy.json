@@ -1,0 +1,15 @@
+{
+  "strategy_name": "NSE 52-Week Closing High / 40-Week EMA Momentum",
+  "start_date": "2016-12-14",
+  "end_date": "2026-12-14",
+  "universe": "NSE listed equities; include delisted; include SME by default",
+  "entry": "Adjusted close today > maximum adjusted close of prior 252 trading sessions",
+  "exit": "Completed weekly adjusted close < 40-week EMA; execute next available session open",
+  "allocation": "Equal weight at annual rebalance; deploy available cash equally among simultaneous new entry signals between annual rebalances",
+  "annual_rebalance": "First available trading session of each calendar year",
+  "execution": "Next available session open",
+  "initial_capital_inr": 1000000,
+  "fee_bps_per_side": 10,
+  "slippage_bps_per_side": 10,
+  "dividends": "Excluded from returns; upstream data does not include dividend reinvestment"
+}

@@ -1,0 +1,18 @@
+{
+  "start": "2016-12-14",
+  "end": "2026-12-14",
+  "initial_capital_inr": 1000000.0,
+  "ending_nav_inr": 7896406.381326397,
+  "total_return": 6.896406381326397,
+  "cagr": 0.22957559878747857,
+  "max_drawdown": -0.4986665657931739,
+  "annualized_volatility": 0.148470135103888,
+  "sharpe_rf0": 1.5098272542764575,
+  "sortino_rf0": 1.8201032211467065,
+  "trading_days": 2474,
+  "trade_events": 22763,
+  "buy_events": 13408,
+  "sell_events": 9355,
+  "ending_positions": 607,
+  "total_fees_inr": 80480.28953152991
+}
